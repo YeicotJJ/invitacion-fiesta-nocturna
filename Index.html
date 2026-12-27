@@ -70,7 +70,7 @@ button:disabled{opacity:.5}
 const $ = id => document.getElementById(id);
 let token = '';
 // Pega aquí la URL de tu implementación (termina en /exec)
-const API = 'PEGA_TU_URL_AQUI';
+const API = 'https://script.google.com/macros/s/AKfycbwCkS1klAjgPHPtaEgPn711E7sZD3yhzN2hJuRqHcvB3ELs4XgxauvSawGR3oK1Xxo_/exec';
 const llamar = datos => fetch(API, { method: 'POST', body: JSON.stringify(datos) }).then(x => x.json());
 const aviso = t => $('aviso').textContent = t;
 const fallo = boton => () => { boton.disabled = false; aviso('Sin conexión con el servidor. Intenta otra vez.'); };
